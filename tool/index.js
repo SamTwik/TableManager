@@ -1,4 +1,4 @@
-const tableManager = require("../TableManager/src/index.js")
+const tableManager = require("../src/index.js")
 
 const readline = require("readline");
 
